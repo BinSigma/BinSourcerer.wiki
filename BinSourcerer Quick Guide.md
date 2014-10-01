@@ -3,10 +3,14 @@ BinSourcerer is an assembly to source code matching framework written in Python.
 
 ### Installation:
 1.Install or update the IDAPython plugin from http://code.google.com/p/idapython/ .
+
 2.Download and install the bs4 (beautifulsoup) Python package from the following link:
-http://www.crummy.com/software/BeautifulSoup/bs4/download/. 
+http://www.crummy.com/software/BeautifulSoup/bs4/download/.
+
 3.Install PySide from https://pypi.python.org/pypi/PySide
+
 4.Unzip the BinSourcerer.zip file and copy the IdaProTextExtractor_Plugin.py file to IDA Pro plugin folder.
+
 5.Open a disassembly and call the plugin either from the menu or with the Ctrl+Shift+J shortcut.
 
 ### Functionality:
