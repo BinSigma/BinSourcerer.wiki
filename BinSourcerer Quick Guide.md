@@ -14,10 +14,13 @@ http://www.crummy.com/software/BeautifulSoup/bs4/download/.
 5.Open a disassembly and call the plugin either from the menu or with the Ctrl+Shift+J shortcut.
 
 ### Functionality:
-•	The “Function Selection” list on the main window shows the list of available functions in the disassembly.
-•	Select the functions for which you would like to generate a feature file. You can select multiple functions using Ctrl+click or Shift+click. Checking the “Select all functions” will generate a complete feature file for the current disassembly.
-•	 In the “Feature Extraction” section, set the path and specify the file name for the feature file. The default extension is xtrak.
-•	The xtrak file is used for extracting all the available features of a single assembly function. The features are stored as a list of tuples in the form of: [(‘tag’,’value’)]. The following tags are assigned to function features:
+•The “Function Selection” list on the main window shows the list of available functions in the disassembly.
+
+•Select the functions for which you would like to generate a feature file. You can select multiple functions using Ctrl+click or Shift+click. Checking the “Select all functions” will generate a complete feature file for the current disassembly.
+
+•In the “Feature Extraction” section, set the path and specify the file name for the feature file. The default extension is xtrak.
+
+•The xtrak file is used for extracting all the available features of a single assembly function. The features are stored as a list of tuples in the form of: [(‘tag’,’value’)]. The following tags are assigned to function features:
 1)	n: function name
 2)	c: constant
 3)	cx: number of constants
@@ -41,9 +44,13 @@ http://www.crummy.com/software/BeautifulSoup/bs4/download/.
 21)	ox: number of code refs from this function
 22)	k: functions called from this function
 23)	kx: number of function calls from this function
+
 Some of these features are meant for offline matching of function in the future versions of the prototype.
-•	Click on the “API Tagging” button to tag functions according to the groups of API function calls. This functionality works on Windows disassemblies.
-•	The “API Tagging” feature will rename the function names according to the API function calls in the body of the function. A three character suffix will be added to the function name for each API category. The following categories are available in the current prototype:
+
+•Click on the “API Tagging” button to tag functions according to the groups of API function calls. This functionality works on Windows disassemblies.
+
+•The “API Tagging” feature will rename the function names according to the API function calls in the body of the function. A three character suffix will be added to the function name for each API category. The following categories are available in the current prototype:
+
 1)	LCH (Launcher): This tag shows that the function might try to manipulate the resource section of the file. This is a common behavior in malware, which load additional modules or packed binaries from the resource section.
 2)	Different forms of injection attacks: PSJ (Process Injection), DLJ (DLL Injection), DRJ (Direct Injection), PRP (Process Replacement), HKJ (Hook Injection), ACJ (APC injection), AUJ (APC User space), AKJ (APC Kernel space)
 3)	WNT (Windows Networking): Common API for networking code.
@@ -56,15 +63,27 @@ Some of these features are meant for offline matching of function in the future 
 10)	ENP (Enumeration)
 11)	HAS (Hashing), CRY (Crypto), CER (Certificates)
 12)	SRV (Services), OSI (Operating System Information)
-•	Click on the “Feature Extraction” button to generate the output feature file. The output file will be saved in the specified path.
-•	At this point you can close the plugin and launch the “main.py” file. This can be done outside or inside IDA Pro.
-•	The main form has three sections, namely Data Extractor, Code Repositories, and Analyzer. The framework allows us to define different sources of data, code search engines, and analyzers.
-•	Click on the Configure button and set the path to Results Folder as well as the Black List File.
-•	The search configurations (delay, filters, black list, proxy, etc.) can also be set using the Configuration window.
-•	There are currently two plugins for GitHub and Ohloh search.
-•	Click on the Start button and open the feature file (Features.xtrk) generated from the plugin.
-•	The list of functions will be shown in the table. The user then selects the functions that should be be matched with source code.
-•	The “Select Features” window, allows the user to specify which features should be included in the output query. Constants, Strings, and Imported functions are selected by default.
-•	Click on the Start button to begin the search. The Report Viewer will list the output of online analysis. It will also display the API tags and a short description of the potential context, in which those API are used.
-•	The online search process depends heavily on the network state and the load of the Ohloh code search engine. You might need to repeat the process in case Ohloh server was not responsive.
-•	The generated HTML file shows the function names, query elements, matched projects, and source files. It might also include offline analysis results and API tags. The results of the offline analysis is based on an API search of common malware functions. If the user unchecks the “Malware and API Tagging”, the offline results will not be displayed in the report.
+
+•Click on the “Feature Extraction” button to generate the output feature file. The output file will be saved in the specified path.
+
+•At this point you can close the plugin and launch the “main.py” file. This can be done outside or inside IDA Pro.
+
+•The main form has three sections, namely Data Extractor, Code Repositories, and Analyzer. The framework allows us to define different sources of data, code search engines, and analyzers.
+
+•Click on the Configure button and set the path to Results Folder as well as the Black List File.
+
+•The search configurations (delay, filters, black list, proxy, etc.) can also be set using the Configuration window.
+
+•There are currently two plugins for GitHub and BlackDuck (former Ohloh) search.
+
+•Click on the Start button and open the feature file (Features.xtrk) generated from the plugin.
+
+•The list of functions will be shown in the table. The user then selects the functions that should be be matched with source code.
+
+•The “Select Features” window, allows the user to specify which features should be included in the output query. Constants, Strings, and Imported functions are selected by default.
+
+•Click on the Start button to begin the search. The Report Viewer will list the output of online analysis. It will also display the API tags and a short description of the potential context, in which those API are used.
+
+•The online search process depends heavily on the network state and the load of the Ohloh code search engine. You might need to repeat the process in case Ohloh server was not responsive.
+
+•The generated HTML file shows the function names, query elements, matched projects, and source files. It might also include offline analysis results and API tags. The results of the offline analysis is based on an API search of common malware functions. If the user unchecks the “Malware and API Tagging”, the offline results will not be displayed in the report.
