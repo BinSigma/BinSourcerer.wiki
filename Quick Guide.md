@@ -1,5 +1,3 @@
-Welcome to the BinSourcerer wiki!
-
 ### About:
 BinSourcerer is an assembly to source code matching framework written in Python. The main purpose of BinSourcerer is to recreate the functionality that RE-Google provided, since the Google Code Search API was discontinued. This plugin can be used for code search (GitHub, BlackDuck, etc.) and function tagging. It generates a disassembly feature file that can be used in various binary analyzes. Moreover, the framework functionality is easily expandable.
 
