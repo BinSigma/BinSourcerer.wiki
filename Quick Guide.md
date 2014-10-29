@@ -9,9 +9,11 @@ http://www.crummy.com/software/BeautifulSoup/bs4/download/.
 
 3.Install PySide from https://pypi.python.org/pypi/PySide
 
-4.Unzip the BinSourcerer.zip file and copy the IdaProTextExtractor_Plugin.py file to IDA Pro plugin folder.
+4.Install Requests from www.python-requests.org/
 
-5.Open a disassembly and call the plugin either from the menu or with the Ctrl+Shift+J shortcut.
+5.Unzip the BinSourcerer.zip file and copy the IdaProTextExtractor_Plugin.py file to IDA Pro plugin folder.
+
+6.Open a disassembly and call the plugin either from the menu or with the Ctrl+Shift+J shortcut.
 
 ### Functionality:
 •The “Function Selection” list on the main window shows the list of available functions in the disassembly.
