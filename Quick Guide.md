@@ -47,14 +47,14 @@ BinSourcerer is an assembly to source code matching framework written in Python.
 22. k: functions called from this function
 23. kx: number of function calls from this function
 
-Some of these features are meant for offline matching of function in the future versions of the prototype.
+Some of these features are meant for offline matching of function in future versions of the prototype.
 
 •Click on the “API Tagging” button to tag functions according to the groups of API function calls. This functionality works on Windows disassemblies.
 
 •The “API Tagging” feature will rename the function names according to the API function calls in the body of the function. A three character suffix will be added to the function name for each API category. The following categories are available in the current prototype:
 
-1)	LCH (Launcher): This tag shows that the function might try to manipulate the resource section of the file. This is a common behavior in malware, which load additional modules or packed binaries from the resource section.
-2)	Different forms of injection attacks: PSJ (Process Injection), DLJ (DLL Injection), DRJ (Direct Injection), PRP (Process Replacement), HKJ (Hook Injection), ACJ (APC injection), AUJ (APC User space), AKJ (APC Kernel space). 
+1. LCH (Launcher): This tag shows that the function might try to manipulate the resource section of the file. This is a common behavior in malware, which load additional modules or packed binaries from the resource section.
+2. Different forms of injection attacks: PSJ (Process Injection), DLJ (DLL Injection), DRJ (Direct Injection), PRP (Process Replacement), HKJ (Hook Injection), ACJ (APC injection), AUJ (APC User space), AKJ (APC Kernel space). 
 3)	WNT (Windows Networking): Common API for networking code. 
 4)	ADB (Anti Debugging): Common API in detecting an attached debugger. 
 5)	AVM (Anti-virtual Machine). 
