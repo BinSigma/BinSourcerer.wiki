@@ -55,16 +55,16 @@ Some of these features are meant for offline matching of function in future vers
 
 1. LCH (Launcher): This tag shows that the function might try to manipulate the resource section of the file. This is a common behavior in malware, which load additional modules or packed binaries from the resource section.
 2. Different forms of injection attacks: PSJ (Process Injection), DLJ (DLL Injection), DRJ (Direct Injection), PRP (Process Replacement), HKJ (Hook Injection), ACJ (APC injection), AUJ (APC User space), AKJ (APC Kernel space). 
-3)	WNT (Windows Networking): Common API for networking code. 
-4)	ADB (Anti Debugging): Common API in detecting an attached debugger. 
-5)	AVM (Anti-virtual Machine). 
-6)	REG (Registry) : Registry manipulating functions. 
-7)	NET (Winsock, WinINet, Cache): Networking functions. Other networking tags: FTP, GPR. 
-8)	File processing and links: URL, DIR, FIL, SRC (Search). 
-9)	MTX (Mutex), PIP (Pipe), MOD (Process memory modification), VIR (Virtual), CRT (Critical Section). 
-10)	ENP (Enumeration). 
-11)	HAS (Hashing), CRY (Crypto), CER (Certificates). 
-12)	SRV (Services), OSI (Operating System Information). 
+3. WNT (Windows Networking): Common API for networking code. 
+4. ADB (Anti Debugging): Common API in detecting an attached debugger. 
+5. AVM (Anti-virtual Machine). 
+6. REG (Registry) : Registry manipulating functions. 
+7. NET (Winsock, WinINet, Cache): Networking functions. Other networking tags: FTP, GPR. 
+8. File processing and links: URL, DIR, FIL, SRC (Search). 
+9. MTX (Mutex), PIP (Pipe), MOD (Process memory modification), VIR (Virtual), CRT (Critical Section). 
+10. ENP (Enumeration). 
+11. HAS (Hashing), CRY (Crypto), CER (Certificates). 
+12. SRV (Services), OSI (Operating System Information). 
 
 •Click on the “Feature Extraction” button to generate the output feature file. The output file will be saved in the specified path. 
 
@@ -76,7 +76,7 @@ Some of these features are meant for offline matching of function in future vers
 
 •The search configurations (delay, filters, black list, proxy, etc.) can also be set using the Configuration window. 
 
-•There are currently two plugins for GitHub and the Black Duck Open Hub Code Search. 
+•There are currently two plugins for GitHub and the [Black Duck Open Hub Code Search](http://code.openhub.net/). 
 
 •Click on the Start button and open the feature file (Features.xtrk) generated from the plugin. 
 
