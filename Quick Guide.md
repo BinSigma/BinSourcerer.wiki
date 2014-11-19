@@ -21,7 +21,7 @@ BinSourcerer is an assembly to source code matching framework written in Python.
 
 •In the “Feature Extraction” section, set the path and specify the file name for the feature file. The default extension is .xtrak.
 
-•The .xtrak file is used for extracting all the available features of a single assembly function. The features are stored as a list of tuples in the form of: [(‘tag’,’value’)]. The following tags are assigned to function features. 
+•The .xtrak file is used for extracting all the available features of a single assembly function. The features are stored as a list of tuples in the form of: [(‘tag’,’value’)]. The following tags are assigned to function features: 
 
 1.n: function name
 2.c: constant
