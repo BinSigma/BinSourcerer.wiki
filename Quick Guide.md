@@ -23,8 +23,8 @@ BinSourcerer is an assembly to source code matching framework written in Python.
 
 •The .xtrak file is used for extracting all the available features of a single assembly function. The features are stored as a list of tuples in the form of: [(‘tag’,’value’)]. The following tags are assigned to function features: 
 
-1.n: function name
-2.c: constant
+1. n: function name
+2. c: constant
 1)	n: function name
 2)	c: constant
 3)	cx: number of constants
