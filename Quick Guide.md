@@ -38,12 +38,12 @@ BinSourcerer is an assembly to source code matching framework written in Python.
 13. f: function flags
 14. i: imported function
 15. ix: number of imports
-16. d: a function that exists in malware dictionary
+16. d: a function that exists in the malware dictionary
 17. dx: number of functions with the MAL tags
 18. t: API tag
 19. tx: number of API tags
 20. o: code references from this function
-21. ox: number of code refs from this function
+21. ox: number of code references from this function
 22. k: functions called from this function
 23. kx: number of function calls from this function
 
