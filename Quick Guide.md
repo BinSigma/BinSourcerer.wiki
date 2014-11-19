@@ -2,16 +2,15 @@
 BinSourcerer is an assembly to source code matching framework written in Python. Its main purpose is to recreate the functionalities that RE-Google provided, since the Google Code Search API has been discontinued. This plugin can be used for code search on GitHub and the Black Duck Open Hub Code Search, as well as for function tagging. It generates a disassembly feature file that can be used in various binary analyzes. Moreover, the framework functionalities can easily be extended. 
 
 ### Installation:
-1.Install or update the IDAPython plugin from http://code.google.com/p/idapython/ .
+1.Install or update the IDAPython plugin from http://code.google.com/p/idapython/.
 
-2.Download and install the bs4 (beautifulsoup) Python package from the following link:
-http://www.crummy.com/software/BeautifulSoup/bs4/download/.
+2.Download and install the Beautiful Soup (bs4) Python package from http://www.crummy.com/software/BeautifulSoup/bs4/download/.
 
-3.Install PySide from https://pypi.python.org/pypi/PySide
+3.Install PySide from https://pypi.python.org/pypi/PySide. 
 
-4.Install Requests from www.python-requests.org/
+4.Install Requests from www.python-requests.org/. 
 
-5.Unzip the BinSourcerer.zip file and copy the IdaProTextExtractor_Plugin.py file to IDA Pro plugin folder.
+5.Unzip the BinSourcerer.zip file and copy the IdaProTextExtractor_Plugin.py file into the IDA Pro plugins folder.
 
 6.Open a disassembly and call the plugin either from the menu or with the Ctrl+Shift+J shortcut.
 
@@ -20,9 +19,9 @@ http://www.crummy.com/software/BeautifulSoup/bs4/download/.
 
 •Select the functions for which you would like to generate a feature file. You can select multiple functions using Ctrl+click or Shift+click. Checking the “Select all functions” will generate a complete feature file for the current disassembly.
 
-•In the “Feature Extraction” section, set the path and specify the file name for the feature file. The default extension is xtrak.
+•In the “Feature Extraction” section, set the path and specify the file name for the feature file. The default extension is .xtrak.
 
-•The xtrak file is used for extracting all the available features of a single assembly function. The features are stored as a list of tuples in the form of: [(‘tag’,’value’)]. The following tags are assigned to function features:
+•The .xtrak file is used for extracting all the available features of a single assembly function. The features are stored as a list of tuples in the form of: [(‘tag’,’value’)]. The following tags are assigned to function features:
 1)	n: function name
 2)	c: constant
 3)	cx: number of constants
@@ -58,7 +57,7 @@ Some of these features are meant for offline matching of function in the future 
 3)	WNT (Windows Networking): Common API for networking code.
 4)	ADB (Anti Debugging): Common API in detecting an attached debugger.
 5)	AVM (Anti-virtual Machine)
-6)	REG (Registry) : Registry manipulating functions
+6)	REG (Registry) : Registry manipulating functions. 
 7)	NET (Winsock, WinINet, Cache): Networking functions. Other networking tags: FTP, GPR
 8)	File processing and links: URL, DIR, FIL, SRC (Search)
 9)	MTX (Mutex), PIP (Pipe), MOD (Process memory modification), VIR (Virtual), CRT (Critical Section)
