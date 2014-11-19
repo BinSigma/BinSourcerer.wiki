@@ -25,17 +25,15 @@ BinSourcerer is an assembly to source code matching framework written in Python.
 
 1. n: function name
 2. c: constant
-1)	n: function name
-2)	c: constant
-3)	cx: number of constants
-4)	s: string
-5)	sx: number of strings
-6)	p: prototype
-7)	a: argument
-8)	r: return type
-9)	m: number of instructions
-10)	g: number of arguments
-11)	b: size of arguments in bytes
+3. cx: number of constants
+4. s: string
+5. sx: number of strings
+6. p: prototype
+7. a: argument
+8. r: return type
+9. m: number of instructions
+10. g: number of arguments
+11. b: size of arguments in bytes
 12)	l: size of local variables in bytes
 13)	f: function flags
 14)	i: imported function
