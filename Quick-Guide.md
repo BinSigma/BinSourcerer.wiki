@@ -6,7 +6,8 @@ BinSourcerer is an assembly to source code matching framework written in Python.
 
 2.Download and install the Beautiful Soup (bs4) Python package from http://www.crummy.com/software/BeautifulSoup/bs4/download/.
 
-3.Install PySide from https://pypi.python.org/pypi/PySide. 
+3.Install PySide from https://pypi.python.org/pypi/PySide.
+>    **(Important note:** *If you're using IDA Pro 6.6 or greater, you shouldn't install PySide, as it comes integrated with IDA* **)**
 
 4.Install Requests from http://www.python-requests.org/. 
 
